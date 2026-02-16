@@ -1,6 +1,7 @@
 import { Stack, StackProps } from "aws-cdk-lib";
 import { LambdaIntegration } from "aws-cdk-lib/aws-apigateway";
 import { ITable } from "aws-cdk-lib/aws-dynamodb";
+import { Effect, PolicyStatement } from "aws-cdk-lib/aws-iam";
 import { Code, Function as LambdaFunction, Runtime } from "aws-cdk-lib/aws-lambda";
 import { Construct } from "constructs";
 import { join } from "node:path";
@@ -18,7 +19,7 @@ export class LambdaStack extends Stack {
     
     const helloLambda = new LambdaFunction(this, 'HelloLambda', {
         runtime: Runtime.NODEJS_20_X,
-        handler: 'handler',
+        handler: 'hello.main',
         code: Code.fromAsset(join(__dirname, '..', '..', 'services', 'hello.ts')),
         environment: {
             TABLE_NAME: props.spacesTable.tableName,
