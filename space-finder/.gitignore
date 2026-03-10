@@ -9,3 +9,4 @@ node_modules
 .env.test
 .env.production
 cdk.out
+spaces.http

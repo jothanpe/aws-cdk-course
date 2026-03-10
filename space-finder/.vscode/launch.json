@@ -5,6 +5,7 @@
             "type": "node",
             "request": "launch",
             "name": "Debug local file",
+            "console": "integratedTerminal",
             "runtimeArgs": [
                 "-r",
                 "ts-node/register"
@@ -13,8 +14,9 @@
                 "${relativeFile}"
             ],
             "env": {
-                "AWS_REGION": "us-east-1",
-                "AWS_PROFILE": "jothan-ol"
+                "AWS_REGION": "us-east-2",
+                "AWS_PROFILE": "jothan-ol",
+                "TABLE_NAME": "SpaceTable-0a937cc15fe7"
             }
         }
     ]
