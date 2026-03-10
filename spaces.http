@@ -1,0 +1,10 @@
+GET https://x36fk5zyt5.execute-api.us-east-2.amazonaws.com/prod/spaces
+###
+
+POST https://x36fk5zyt5.execute-api.us-east-2.amazonaws.com/prod/spaces
+content-type: application/json
+
+{
+    "location": "Paris"
+}
+###
